@@ -1,0 +1,110 @@
+#!/bin/sh -f
+
+cd "/home/urp03/lss3/DDR2_Memory_Controller/script/OUTPUT_STEP1"
+export AAHARM_GDB_SERVER="/tools/intel/riscfree/debugger/gdbserver-arm"
+export AARCH64_ELF="/tools/intel/riscfree/toolchain/Arm/aarch64-none-elf"
+export AARCH64_LINUX="/tools/intel/riscfree/toolchain/Arm/aarch64-none-linux-gnu"
+export ARMDS_HOME="/tools/ARM_DS"
+export ARMLMD_LICENSE_FILE="8224@semi-lic.skku.edu"
+export BWSDK_CONFIG="/etc/bittware-sdk"
+export BWSDK_ROOT="/usr/share/bittware-sdk"
+export BWSDK_VERSION="2025.5.0"
+export CUSTOM_COMPILER_HOME="/usr/synopsys/customcompiler/V-2023.12-SP2"
+export DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/4003/bus"
+export DC_HOME="/usr/synopsys/syn/V-2023.12-SP5"
+export DISABLE_LIBRARY_MAP_CHECK="1"
+export DISPLAY="localhost:15.0"
+export EUCLIDE_HOME="/home/temp_id/synopsys/eclipse"
+export FLEXLM_BORROWFILE="/home/urp03/.ubuntu-borrow.txt"
+export FM_HOME="/home/temp_id/synopsys/fm/R-2020.09-SP1"
+export HISTTIMEFORMAT="20%y/%m/%d %T "
+export HOME="/home/urp03"
+export IPMIVIEW_HOME="/tools/IPMIView/"
+export LANG="en_US.UTF-8"
+export LD_LIBRARY_PATH="/usr/synopsys/vcs/V-2023.12-SP2/lib:/usr/synopsys/vcs/V-2023.12-SP2/linux64/lib:"
+export LESSCLOSE="/usr/bin/lesspipe %s %s"
+export LESSOPEN="| /usr/bin/lesspipe %s"
+export LM_LICENSE_FILE="1800@localhost"
+export LOGNAME="urp03"
+export LS_COLORS="rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:"
+export MOTD_SHOWN="pam"
+export NOVAS_ENABLE_NOBINDDOC_CHECK=""
+export NOVAS_LC_ALL="C"
+export NOVAS_NO_DUMP_LOGDIR="1"
+export OLDPWD="/home/urp03/lss3/DDR2_Memory_Controller/script"
+export OVA_UUM="0"
+export PATH=".:/usr/synopsys/vcs/V-2023.12-SP2/bin:/usr/synopsys/verdi/V-2023.12-SP2-1/bin:/usr/synopsys/syn/V-2023.12-SP5/bin:/home/temp_id/synopsys/spyglass/P-2019.06-SP2-17/SPYGLASS_HOME/bin:/home/temp_id/synopsys/fm/R-2020.09-SP1/bin:/home/temp_id/synopsys/prime/R-2020.09-SP1/bin:/usr/synopsys/customcompiler/V-2023.12-SP2/bin:/tools/Xilinx/Vivado/2024.1/bin:/tools/Xilinx/Vitis/2024.1/bin:/tools/intel/quartus/bin:/tools/intel/riscfree/RiscFree:/tools/ARM_DS/bin:/home/temp_id/synopsys/eclipse/bin:/tools/intel/qsys/bin:/tools/IPMIView//bin:/tools/intel/riscfree/toolchain/Arm/aarch64-none-linux-gnu/bin:/tools/intel/riscfree/toolchain/Arm/aarch64-none-elf/bin:/tools/intel/riscfree/debugger/gdbserver-arm:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/bittware-sdk/bin"
+export PRIME_HOME="/home/temp_id/synopsys/prime/R-2020.09-SP1"
+export PWD="/home/urp03/lss3/DDR2_Memory_Controller/script/OUTPUT_STEP1"
+export QSYS_HOME="/tools/intel/qsys"
+export QUARTUS_HOME="/tools/intel/quartus"
+export RISCFREE_HOME="/tools/intel/riscfree"
+export ROOT_PATH="/home/urp03/lss3/DDR2_Memory_Controller/script/.."
+export SCRIPT_NAME="vcs"
+export SCRNAME="vcs"
+export SHELL="/bin/bash"
+export SHLVL="4"
+export SNPSLMD_LICENSE_FILE="27020@semi-lic.skku.edu"
+export SNPS_INTERNAL_VCS_LINUX_OS="ubuntu"
+export SNPS_VCS_CLANG_PATH="/usr/synopsys/vcs/V-2023.12-SP2/linux64/clang"
+export SNPS_VCS_INTERNAL_CURR_PID="3447513"
+export SNPS_VCS_INTERNAL_MAKE="make"
+export SNPS_VCS_INTERNAL_MAKE_OPT=""
+export SNPS_VCS_INTERNAL_MEMPRELOAD_USE_LIBC="1"
+export SNPS_VCS_INTERNAL_ROOT_PID="3447513"
+export SNPS_VCS_INTERNAL_ROOT_START_TIME="1770370971.957235018"
+export SNPS_VCS_INTERNAL_SR_ASLR_RESTART="1"
+export SNPS_VCS_INTERNAL_UBUNTU_PRE_LDFLAGS=" -no-pie "
+export SNPS_VCS_PYTHON3="/usr/synopsys/vcs/V-2023.12-SP2/linux64/bin/Python-3.6.1/bin/python3"
+export SNPS_VERDI_INTERNAL_LP_XML_NEW_FLOW="1"
+export SPYGLASS_HOME="/home/temp_id/synopsys/spyglass/P-2019.06-SP2-17/SPYGLASS_HOME"
+export SSH_CLIENT="10.240.16.124 59222 7777"
+export SSH_CONNECTION="10.240.16.124 59222 115.145.211.102 7777"
+export SSH_TTY="/dev/pts/5"
+export SYNOPSYS_SIM="/usr/synopsys/vcs/V-2023.12-SP2"
+export TERM="xterm"
+export TOOL_HOME="/usr/synopsys/vcs/V-2023.12-SP2/linux64"
+export TURBO_LOG_DIR="/tmp/vcs_20260206094251_3447513"
+export UNAME="/bin/uname"
+export USER="urp03"
+export VCS_ARCH="linux64"
+export VCS_ARG_ADDED_FOR_TMP="1"
+export VCS_COM="/usr/synopsys/vcs/V-2023.12-SP2/linux64/bin/vcs1"
+export VCS_DEPTH="0"
+export VCS_EXEC_DONE="1"
+export VCS_HOME="/usr/synopsys/vcs/V-2023.12-SP2"
+export VCS_MODE_FLAG="64"
+export VCS_MX_HOME_INTERNAL="1"
+export VCS_PATHMAP_PRELOAD_DONE="1"
+export VCS_PYTHON3="/usr/synopsys/vcs/V-2023.12-SP2/linux64/bin/Python-3.6.1/bin/python3"
+export VERDI_HOME="/usr/synopsys/verdi/V-2023.12-SP2-1"
+export VITIS_HOME="/tools/Xilinx/Vitis/2024.1"
+export VIVADO_HOME="/tools/Xilinx/Vivado/2024.1"
+export VMR_MODE_FLAG="64"
+export XDG_DATA_DIRS="/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop"
+export XDG_RUNTIME_DIR="/run/user/4003"
+export XDG_SESSION_CLASS="user"
+export XDG_SESSION_ID="1462"
+export XDG_SESSION_TYPE="tty"
+export XILINXD_LICENSE_FILE="2100@semi-lic.skku.edu"
+export _="/usr/bin/time"
+export sysc_uni_pwd="/home/urp03/lss3/DDR2_Memory_Controller/script/OUTPUT_STEP1"
+unset VERDI_ADV_COMPILE
+if [ -z "${ELABCOM_DIAGTOOL_PREFIX}" ] && [ -z "${ELABCOM_DIAGTOOL_POSTFIX}" ];
+then
+    unset TURBO_LOG_DIR ;\rm -rf simv.daidir/elabcomLog ;/usr/synopsys/vcs/V-2023.12-SP2/linux64/bin/elabcom -logdir simv.daidir/elabcomLog  -simvdaidir simv.daidir  -lib simv.daidir/work  -saveLevel  -elab simv.daidir/kdb -simflow -simdir simv.daidir/kdb_libs -topfile simv.daidir/.elabcomTopFile -ssv -ssy  -Lf work +disable_message+C00380+C00381 +disable_message+C00388+C00389  >& /dev/null  && echo Success >& simv.daidir/.elabcomReport || echo Fail >& simv.daidir/.elabcomReport; \rm -rf simv.daidir/work.lib++ simv.daidir/kdb_libs/ 
+else
+    unset TURBO_LOG_DIR ;\rm -rf simv.daidir/elabcomLog ; ${ELABCOM_DIAGTOOL_PREFIX} /usr/synopsys/vcs/V-2023.12-SP2/linux64/bin/elabcom -logdir simv.daidir/elabcomLog  -simvdaidir simv.daidir  ${ELABCOM_DIAGTOOL_POSTFIX}  -lib simv.daidir/work  -saveLevel  -elab simv.daidir/kdb -simflow -simdir simv.daidir/kdb_libs -topfile simv.daidir/.elabcomTopFile -ssv -ssy  -Lf work +disable_message+C00380+C00381 +disable_message+C00388+C00389 
+    status=$?
+    if [ "$status" == 0 ];
+    then
+        echo Success >& simv.daidir/.elabcomReport
+    else
+        echo Fail >& simv.daidir/.elabcomReport
+    fi
+
+ \rm -rf simv.daidir/work.lib++ simv.daidir/kdb_libs/ 
+fi
+
+
+sed -i -e 's/^ELAB=FALSE$/ELAB=TRUE/' simv.daidir/simv.kdb 
